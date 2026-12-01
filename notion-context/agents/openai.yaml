@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion 项目记忆"
+  short_description: "从私人指南找回项目进度和偏好，按已授权范围保存长期结论与资料"
+  default_prompt: "用 $notion-context 找到这个项目上次确认的结论和待办，然后从那里继续。"
