@@ -1,0 +1,13 @@
+interface:
+  display_name: 辅助学习
+  short_description: 从实际问题出发，查阅资料，先建立直觉，再把公式讲回具体场景
+  default_prompt: 用 $learning 带我学习卡尔曼滤波，从实际问题建立直觉，再解释更新公式里的每一项。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
