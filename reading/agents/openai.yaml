@@ -1,7 +1,7 @@
 interface:
   display_name: 辅助阅读 · AI 代读
-  short_description: 按你的已有认识补足背景，代读原作与延伸资料，写成有细节、有新视角的独立文稿
-  default_prompt: 用 $reading 选一个我平时很少接触的题材，查读资料，从具体故事讲起，写成一篇我能直接读懂的文章。
+  short_description: 代读原作，补足必要背景，讲清作者的思路与依据，写成能独立读懂的文章
+  default_prompt: 用 $reading 带我读《结构化拖延》，讲清作者的主要观点和理由。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

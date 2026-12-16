@@ -1,7 +1,7 @@
 interface:
   display_name: 辅助学习
-  short_description: 从已有认识出发，讲清直观和原理，学会从陌生问题中认出适用的方法
-  default_prompt: 用 $learning 带我学卡尔曼滤波，从我熟悉的均值和方差讲起，再示范碰到哪些新问题会想到它。
+  short_description: 根据已有知识和具体疑问安排讲解，讲清概念、推导和方法的适用条件
+  default_prompt: 用 $learning 给我讲清楚卡尔曼滤波每次更新估计值时，两部分权重是怎么确定的。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
